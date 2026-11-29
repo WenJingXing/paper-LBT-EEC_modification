@@ -1,0 +1,35 @@
+Init:showProcesses = off
+Init:showMultipartonInteractions = off
+Init:showChangedSettings = off
+Init:showChangedParticleData = off
+Stat:showProcessLevel = off
+Stat:showErrors = off
+
+Beams:eCM = 5020
+Beams:idA = 2212
+Beams:idB = 2212
+
+HardQCD:all = on
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+HadronLevel:Decay = on
+
+PDF:pSet = 20
+SigmaProcess:alphaSvalue = 0.118
+SpaceShower:rapidityOrder = on
+MultipartonInteractions:ecmRef = 7000
+TimeShower:alphaSvalue = 0.118
+SpaceShower:alphaSvalue = 0.118
+MultipartonInteractions:alphaSvalue = 0.118
+MultipartonInteractions:pT0Ref = 1.41
+MultipartonInteractions:ecmPow = 0.03
+MultipartonInteractions:coreRadius = 0.76
+MultipartonInteractions:coreFraction = 0.63
+ColourReconnection:range = 5.18
+
+HadronLevel:Hadronize = on
+111::mayDecay = false
+311::mayDecay = false
+

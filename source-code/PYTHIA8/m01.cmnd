@@ -1,0 +1,32 @@
+Init:showProcesses = off
+Init:showMultipartonInteractions = off
+Init:showChangedSettings = off
+Init:showChangedParticleData = off
+Stat:showProcessLevel = off
+Stat:showErrors = off
+
+Next:numberShowInfo = 0
+Next:numberShowProcess = 0
+Next:numberShowEvent = 0
+
+Beams:idA = 2212
+Beams:idB = 2212
+Beams:eCM = 5020.
+
+Main:numberOfEvents = 10
+
+TimeShower:pTmin = 2.0
+
+HadronLevel:Hadronize = on
+HadronLevel:Decay = on
+111::mayDecay = false
+311::mayDecay = false
+
+PhaseSpace:bias2Selection = on
+PhaseSpace:bias2SelectionPow = 2
+PhaseSpace:bias2SelectionRef = 50.0
+
+HardQCD:all = on
+
+PhaseSpace:pTHatMin = 50.0
+PhaseSpace:pTHatMax = -1.0

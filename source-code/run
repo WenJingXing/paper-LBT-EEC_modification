@@ -1,0 +1,60 @@
+#!/bin/bash
+
+source msg
+
+echo
+msg 'running PYTHIA8'
+
+
+cd PYTHIA8
+./compile.sh||{
+   warning "running failed"
+   continue
+ }
+
+./driver.sh||{
+  warning "running failed"
+  contunue
+}
+
+cd ..
+
+cd LBT
+rm -r build
+./compile
+./driver.sh||{
+  warning "running failed"
+  contunue
+}
+
+cd ..
+
+
+
+cd lpnega_Frag
+ 
+./compile.sh||{
+  warning "running failed"
+  continue
+}
+
+./driver.sh||{
+  warning "running failed"
+  continue
+}
+
+cd ..
+
+cd lpposi_Frag
+
+./compile.sh||{
+  warning "running failed"
+  continue
+}
+
+./driver.sh||{
+  warning "running failed"
+  continue
+}
+
+cd ../
